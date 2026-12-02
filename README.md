@@ -1,120 +1,108 @@
-<!-- SERGEYDEV / ENGINEERING LOG -->
+<!-- SERGEYDEV // ANSI-STYLE ASCII PROFILE -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/DarkNightMoon/DarkNightMoon/main/assets/sergeydev-cover.svg" width="100%" alt="SERGEYDEV — Code is the medium. Understanding is the point." />
-</div>
 
-<div align="center">
-  <p><b>Independent developer · Systems thinker · Relentless experimenter</b></p>
-  <p>
-    <a href="https://github.com/DarkNightMoon?tab=repositories">PROJECTS</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/DarkNightMoon">PROFILE</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/DarkNightMoon?tab=stars">INSPIRATION</a>
-  </p>
+```text
+              ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+           ▄██▀                                     ▀██▄
+        ▄██▀           S E R G E Y D E V               ▀██▄
+      ▄██▀                                               ▀██▄
+     ██                                                     ██
+     ██   ▒▓█▒ ▓█░▓█ ▒▓█▒   ░▓█░ ▓█▒▓█ ░   ▓ █▒▓█          ██
+     ██   ▓     ▒     █   ░ ▓     ░     █   ▒ ▓   █          ██
+     ██   ▒     █     ▓   █ ░     █      █ ▓  ▒   ▓          ██
+     ██    ░▓█  ▓█▒▓  ░▓█░  █ ▓█▒ ▓█░▓    █   █   ░          ██
+     ██       █ ░     █ ▓   ▓   █ ▒       ▓   ▓   █          ██
+     ██       ▓ █     ▓  ▓  ▒   ▓ █       ▒   ░   ▓          ██
+     ██   █▒▓█  ▓█░▓█ ▒   ▓  ░▓█░ ▓█▒▓█   █   █▒▓█           ██
+     ██                                                     ██
+     ██       PYTHON  /  RUST  /  C  /  JAVA  /  GIT        ██
+      ▀██▄                                               ▄██▀
+        ▀██▄       [ BUILD • BREAK • UNDERSTAND ]      ▄██▀
+           ▀██▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄██▀
+```
+
+**A developer's corner of the internet.**  
+*Code, curiosity, systems, and the occasional spectacular bug.*
+
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+```text
+  ABOUT.TXT
+  ─────────────────────────────────────────────────────────────────
 
-## THE PERSON BEHIND THE CODE
+  Interested in how software works, not just how to make it run.
+  I like exploring systems, building applications, automating
+  tedious workflows, and figuring out what happens under the hood.
 
-I like understanding what happens beneath the interface: how a program is put together, how an operating system manages its moving parts, and how separate pieces of software can be made to work as one.
+  Current interests:
+    > systems programming
+    > desktop and Android applications
+    > automation and local AI
+    > understanding computers from the inside
 
-My interests sit somewhere between **systems programming, application development, automation, and local AI**. I move between languages and tools depending on the problem—not because a stack is fashionable, but because the trade-offs are interesting.
+  Philosophy: read the docs, test the idea, inspect the failure,
+              then try again.
+```
 
-I learn by making things, taking them apart, and rebuilding them with a better mental model.
+## [ 01 ] THE WORKBENCH
 
-</td>
-<td width="40%" valign="top">
+```text
+  +----------------------------------------------------------------+
+  | PROJECT       | TRANSMISSION                                   |
+  +----------------------------------------------------------------+
+  | SENTINEL      | Windows desktop automation / browser workflows |
+  |               | An experiment in making desktop tasks useful   |
+  |               | and repeatable.                                |
+  +----------------------------------------------------------------+
+  | OSMIUM        | Android assistant / local AI integration       |
+  |               | Exploring voice, device workflows and context. |
+  +----------------------------------------------------------------+
+  | SMALL BUILDS  | Utilities, prototypes and technical experiments|
+  |               | Built to solve problems and learn by doing.    |
+  +----------------------------------------------------------------+
+```
 
-## OPERATING PRINCIPLES
-
-**01 / Understand the mechanism**
-
-Don't stop at making it run. Find out why it runs.
-
-**02 / Prefer useful complexity**
-
-Build the smallest thing that genuinely solves the problem.
-
-**03 / Stay language-agnostic**
-
-The problem chooses the tool. The tool doesn't choose the problem.
-
-**04 / Iterate in public**
-
-Experiments, mistakes, and improvements are all part of the work.
-
-</td>
-</tr>
-</table>
-
-## THE WORKBENCH
-
-A few directions I'm actively exploring. These are works in progress and experiments—not inflated claims of finished products.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 — SENTINEL
-**Desktop automation / Windows**
-
-Exploring a desktop agent that can operate applications, automate browser workflows, extract information, and turn multi-step tasks into repeatable actions.
-
-<sub>INTERESTS — DESKTOP CONTROL · BROWSER AUTOMATION · LOCAL INFERENCE</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — OSMIUM
-**Android assistant / device workflows**
-
-An Android-first assistant concept: voice-driven interaction, device controls, useful context, and a connection to locally hosted models.
-
-<sub>INTERESTS — ANDROID · KOTLIN · VOICE · LOCAL AI</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 — SYSTEMS & LOW-LEVEL
-**Rust / C**
-
-Learning how to build software closer to the machine: memory, ownership, processes, performance, and the design decisions behind reliable systems.
-
-</td>
-<td width="50%" valign="top">
-
-### 04 — TOOLS THAT REMOVE FRICTION
-**Python / Java**
-
-Small utilities, experiments, and application ideas. I enjoy turning repetitive or awkward workflows into something straightforward.
-
-</td>
-</tr>
-</table>
-
-## LANGUAGES & TOOLS
+## [ 02 ] LANGUAGES & TOOLS
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,c,java,git&theme=dark" alt="Python, Rust, C, Java and Git" />
-  <br/>
-  <sub>Languages and tools I know and work with. Depth varies by project; learning never stops.</sub>
+
+```text
+  ┌──────────────┬──────────────┬──────────────┬──────────────┐
+  │    PYTHON    │     RUST     │      C       │     JAVA     │
+  │   scripting  │    systems   │  low-level   │ applications │
+  └──────────────┴──────────────┴──────────────┴──────────────┘
+
+                     VERSION CONTROL : GIT
+```
+
+<img src="https://skillicons.dev/icons?i=python,rust,c,java,git&theme=dark" alt="Python, Rust, C, Java and Git" />
+
 </div>
+
+## [ 03 ] CURRENT TRANSMISSION
+
+```text
+  STATUS  : LEARNING / BUILDING / REFACTORING
+  FOCUS   : RUST · SYSTEMS · AUTOMATION · SOFTWARE DESIGN
+  METHOD  : EXPERIMENT -> DEBUG -> UNDERSTAND -> REPEAT
+```
 
 ---
 
 <div align="center">
 
-### LESS NOISE. MORE UNDERSTANDING.
+```text
+  ┌──────────────────────────────────────────────────────────────┐
+  │                                                              │
+  │   "The best way to understand a system is to build one."     │
+  │                                                              │
+  │                     — SERGEYDEV                              │
+  └──────────────────────────────────────────────────────────────┘
+```
 
-<sub>SERGEYDEV / BUILT THROUGH CURIOSITY, DEBUGGING, AND ITERATION.</sub>
+<sub>ASCII FIRST. ALWAYS BUILDING.</sub>
 
 </div>
