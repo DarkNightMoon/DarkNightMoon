@@ -1,108 +1,134 @@
-<!-- SERGEYDEV // gradient terminal profile -->
+<!-- SERGEYDEV // HACKER WORKSTATION -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=SergeyDEV&fontSize=72&fontColor=F5F5F5&fontAlignY=38&desc=BUILD%20%E2%80%A2%20BREAK%20%E2%80%A2%20UNDERSTAND%20%E2%80%A2%20REPEAT&descSize=14&descAlignY=58&descColor=D0D0D0&color=0:050505,35:292929,70:666666,100:111111&animation=fadeIn" width="100%" alt="SergeyDEV gradient banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050505,25:171717,55:454545,78:242424,100:050505&text=SergeyDEV&fontColor=F5F5F5&fontSize=76&fontAlignY=42&desc=INDEPENDENT%20DEVELOPER%20%2F%2F%20ALWAYS%20BUILDING&descSize=13&descColor=C4C4C4&descAlignY=62&animation=fadeIn" width="100%" alt="SergeyDEV workstation banner" />
 
 ```text
-   _____ _____ ____   ____ _____ __   __DEV
-  / ____| ____|  _ \ / ___| ____|\ \ / /
-  \___ \|  _| | |_) | |  _|  _|   \ V /
-   ___) | |___|  _ <| |_| | |___   | |
-  |____/|_____|_| \_\\____|_____|  |_|
+        .-------------------------------------------------------.
+        |  SERGEY@DEVSTATION                         [_][□][X]  |
+        |-------------------------------------------------------|
+        |                                                       |
+        |   _____ _____ ____   ____ _____ __   __DEV            |
+        |  / ____| ____|  _ \ / ___| ____|\ \ / /               |
+        |  \___ \|  _| | |_) | |  _|  _|   \ V /                |
+        |   ___) | |___|  _ <| |_| | |___   | |                  |
+        |  |____/|_____|_| \_\\____|_____|  |_|                  |
+        |                                                       |
+        |  [ SYSTEM ONLINE ]     [ SESSION: ACTIVE ]             |
+        '-------------------------------------------------------'
 ```
 
-### `INDEPENDENT DEVELOPER // SOFTWARE EXPLORER`
-
-<sub>LEARN DEEPLY · BUILD THOUGHTFULLY · KEEP EXPERIMENTING</sub>
+`> BUILD  /  DEBUG  /  UNDERSTAND  /  REPEAT`
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-SergeyDEV-242424?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DarkNightMoon)
-![Profile views](https://komarev.com/ghpvc/?username=DarkNightMoon&style=for-the-badge&color=555555&label=VISITORS)
+[![GitHub](https://img.shields.io/badge/GITHUB-SergeyDEV-202020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DarkNightMoon)
+![Profile views](https://komarev.com/ghpvc/?username=DarkNightMoon&style=for-the-badge&color=444444&label=VISITORS)
 
 </div>
 
 ---
 
-```bash
-┌─[ sergey@devstation ]
-└──╼ $ ./introduce.sh
+## `01 // CONNECTION ESTABLISHED`
 
-  NAME       : Sergey
-  HANDLE     : SergeyDEV
-  ROLE       : Independent developer
-  APPROACH   : Learn by building
-  INTERESTS  : Systems / Desktop / Automation
-  EXPLORING  : Rust & software engineering
+```console
+┌──[ sergey@devstation ]─[ ~ ]
+└─$ whoami
 
-  "Understand the machine. Then make it do something useful."
+  Sergey
+  Independent developer
+  Curious by default. Practical by design.
+
+┌──[ sergey@devstation ]─[ ~/profile ]
+└─$ cat mission.txt
+
+  Learn how things work.
+  Build useful software.
+  Break things. Debug them.
+  Repeat until it makes sense.
 ```
 
-## `01 // ABOUT`
+## `02 // ABOUT THE OPERATOR`
 
 I'm interested in how software works beneath the surface: how programs are structured, how systems behave, and how separate components become useful applications.
 
 I learn by experimenting, building, debugging, and understanding why something works—not just copying the result.
 
-## `02 // AREAS OF INTEREST`
+## `03 // ACTIVE TERMINALS`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### `[ SYSTEMS ]`
+**`[01] SYSTEMS`**
 
-Operating systems, low-level concepts, performance, and the mechanics behind software.
+```text
+> inspect architecture
+> understand processes
+> explore low-level concepts
+```
 
 </td>
 <td width="50%" valign="top">
 
-### `[ APPLICATIONS ]`
+**`[02] APPLICATIONS`**
 
-Desktop tools, interfaces, and practical software built to solve real problems.
+```text
+> design useful tools
+> build desktop software
+> solve practical problems
+```
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### `[ AUTOMATION ]`
+**`[03] AUTOMATION`**
 
-Scripting, workflow automation, and tools that remove repetitive work.
+```text
+> script repetitive tasks
+> connect workflows
+> build small utilities
+```
 
 </td>
 <td width="50%" valign="top">
 
-### `[ EXPERIMENTS ]`
+**`[04] EXPERIMENTS`**
 
-Prototypes, unfamiliar technologies, and learning through implementation.
+```text
+> prototype ideas
+> test unfamiliar tech
+> learn through implementation
+```
 
 </td>
 </tr>
 </table>
 
-## `03 // ON THE WORKBENCH`
+## `04 // CURRENT TOOLCHAIN`
 
 <div align="center">
 
-[![Rust](https://img.shields.io/badge/RUST-EXPLORING-292929?style=for-the-badge&logo=rust&logoColor=F5F5F5)](https://www.rust-lang.org/)
-[![Git](https://img.shields.io/badge/GIT-VERSION_CONTROL-292929?style=for-the-badge&logo=git&logoColor=F5F5F5)](https://git-scm.com/)
+[![Rust](https://img.shields.io/badge/RUST-EXPLORING-242424?style=for-the-badge&logo=rust&logoColor=F5F5F5)](https://www.rust-lang.org/)
+[![Git](https://img.shields.io/badge/GIT-VERSION_CONTROL-242424?style=for-the-badge&logo=git&logoColor=F5F5F5)](https://git-scm.com/)
 
 </div>
 
-<sub>Technologies shown here reflect current learning, not claimed expertise.</sub>
+<sub>Displayed technologies reflect current learning, not claimed mastery.</sub>
 
-## `04 // GITHUB TELEMETRY`
+## `05 // REPOSITORY MONITOR`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkNightMoon&show_icons=true&hide_border=true&bg_color=101010&title_color=F5F5F5&text_color=BDBDBD&icon_color=E0E0E0&ring_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkNightMoon&layout=compact&hide_border=true&bg_color=101010&title_color=F5F5F5&text_color=BDBDBD" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DarkNightMoon&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5F5F5&text_color=B8B8B8&icon_color=E0E0E0&ring_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkNightMoon&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5F5F5&text_color=B8B8B8" alt="Most used languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarkNightMoon&bg_color=101010&color=BDBDBD&line=777777&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarkNightMoon&bg_color=0D0D0D&color=B8B8B8&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -110,17 +136,19 @@ Prototypes, unfamiliar technologies, and learning through implementation.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:111111,50:444444,100:050505" width="100%" alt="Monochrome gradient footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:050505,45:333333,75:666666,100:111111" width="100%" alt="Dark silver gradient footer" />
 
 ```text
-[ SESSION CLOSED ]
-
-Thanks for stopping by.
-Keep questioning everything.
-
-SERGEYDEV // EOF
+┌───────────────────────────────────────────────────────┐
+│  CONNECTION CLOSED                                    │
+│                                                       │
+│  Thanks for visiting the workstation.                │
+│  Stay curious. Keep building.                         │
+│                                                       │
+│  SERGEYDEV // END OF LINE                             │
+└───────────────────────────────────────────────────────┘
 ```
 
-<sub>MONOCHROME GRADIENT · POWERED BY CURIOSITY</sub>
+<sub>MONOCHROME WORKSTATION · SILVER GRADIENT · NO SHORTCUTS</sub>
 
 </div>
