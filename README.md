@@ -1,14 +1,17 @@
-<!-- SERGEYDEV / PROFILE INDEX -->
+<!-- SERGEYDEV / ENGINEERING LOG -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/DarkNightMoon/DarkNightMoon/main/assets/sergeydev-cover.svg" width="100%" alt="SergeyDEV — Learn deeply. Build deliberately." />
-  <br/>
-  <h3>Curiosity, engineered.</h3>
-  <p><code>SOFTWARE · SYSTEMS · AUTOMATION · EXPERIMENTS</code></p>
+  <img src="https://raw.githubusercontent.com/DarkNightMoon/DarkNightMoon/main/assets/sergeydev-cover.svg" width="100%" alt="SERGEYDEV — Code is the medium. Understanding is the point." />
+</div>
+
+<div align="center">
+  <p><b>Independent developer · Systems thinker · Relentless experimenter</b></p>
   <p>
-    <a href="https://github.com/DarkNightMoon">GITHUB</a>
-    &nbsp; / &nbsp;
-    <a href="https://github.com/DarkNightMoon?tab=repositories">PROJECT ARCHIVE</a>
+    <a href="https://github.com/DarkNightMoon?tab=repositories">PROJECTS</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/DarkNightMoon">PROFILE</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/DarkNightMoon?tab=stars">INSPIRATION</a>
   </p>
 </div>
 
@@ -16,102 +19,102 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-###  ABOUT
+## THE PERSON BEHIND THE CODE
 
-I'm a developer in the making, drawn to the parts of computing that sit just below the surface: how systems fit together, how software behaves, and how an idea becomes something you can actually use.
+I like understanding what happens beneath the interface: how a program is put together, how an operating system manages its moving parts, and how separate pieces of software can be made to work as one.
 
-I learn by building. That means prototypes, broken builds, debugging sessions, reading source, and occasionally discovering that the clever solution was the wrong one.
+My interests sit somewhere between **systems programming, application development, automation, and local AI**. I move between languages and tools depending on the problem—not because a stack is fashionable, but because the trade-offs are interesting.
 
-**I value understanding over collecting tools.**
+I learn by making things, taking them apart, and rebuilding them with a better mental model.
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="top">
 
-###  CURRENT FIXATIONS
+## OPERATING PRINCIPLES
 
-- Systems programming & Rust
-- Desktop software
-- Automation and agentic tools
-- Local AI and model integration
-- Android development
+**01 / Understand the mechanism**
 
-<br/>
+Don't stop at making it run. Find out why it runs.
 
-**Working principle**
+**02 / Prefer useful complexity**
 
-<code>Make it work → understand it → make it better.</code>
+Build the smallest thing that genuinely solves the problem.
+
+**03 / Stay language-agnostic**
+
+The problem chooses the tool. The tool doesn't choose the problem.
+
+**04 / Iterate in public**
+
+Experiments, mistakes, and improvements are all part of the work.
 
 </td>
 </tr>
 </table>
 
-## SELECTED WORK / THE WORKBENCH
+## THE WORKBENCH
 
-These are the kinds of systems I'm exploring and building—not a list of polished products pretending to be shipped.
+A few directions I'm actively exploring. These are works in progress and experiments—not inflated claims of finished products.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 01 — SENTINEL
-**Desktop automation**
+### 01 — SENTINEL
+**Desktop automation / Windows**
 
-A Windows-side assistant concept focused on controlling desktop workflows, browser automation, and turning repetitive actions into reliable procedures.
+Exploring a desktop agent that can operate applications, automate browser workflows, extract information, and turn multi-step tasks into repeatable actions.
 
-<sub>FOCUS&nbsp; / &nbsp;WINDOWS · RUST/PYTHON EXPLORATION · BROWSER AUTOMATION</sub>
+<sub>INTERESTS — DESKTOP CONTROL · BROWSER AUTOMATION · LOCAL INFERENCE</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 02 — OSMIUM
-**Personal Android assistant**
+### 02 — OSMIUM
+**Android assistant / device workflows**
 
-An Android-first assistant concept exploring voice interaction, device workflows, activity context, and a bridge to locally hosted AI.
+An Android-first assistant concept: voice-driven interaction, device controls, useful context, and a connection to locally hosted models.
 
-<sub>FOCUS&nbsp; / &nbsp;ANDROID · KOTLIN · LOCAL AI INTEGRATION</sub>
+<sub>INTERESTS — ANDROID · KOTLIN · VOICE · LOCAL AI</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 03 — SMALL TOOLS
-**Utilities & experiments**
+### 03 — SYSTEMS & LOW-LEVEL
+**Rust / C**
 
-Small applications and scripts built to solve a concrete problem, test an idea, or understand a technology from the inside.
+Learning how to build software closer to the machine: memory, ownership, processes, performance, and the design decisions behind reliable systems.
 
 </td>
 <td width="50%" valign="top">
 
-#### 04 — THE LEARNING CURVE
-**Rust & systems**
+### 04 — TOOLS THAT REMOVE FRICTION
+**Python / Java**
 
-Currently spending time with Rust: ownership, borrowing, error handling, project structure, and the trade-offs behind systems-level software.
+Small utilities, experiments, and application ideas. I enjoy turning repetitive or awkward workflows into something straightforward.
 
 </td>
 </tr>
 </table>
 
-## TOOLBOX / IN PROGRESS
+## LANGUAGES & TOOLS
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,kotlin,git,github,windows,linux&theme=dark" alt="Rust, Python, Kotlin, Git, GitHub, Windows and Linux" />
+  <img src="https://skillicons.dev/icons?i=python,rust,c,java,git&theme=dark" alt="Python, Rust, C, Java and Git" />
   <br/>
-  <sub>Learning and using these technologies at different depths. No proficiency inflation.</sub>
+  <sub>Languages and tools I know and work with. Depth varies by project; learning never stops.</sub>
 </div>
-
-## A NOTE ON THIS PROFILE
-
-I'm not here to make a wall of badges look like experience. This page is a snapshot of what I'm exploring, what I'm building, and what I want to understand next.
-
-If a repository catches your eye, open it, inspect the code, and tell me what could be better. That's a more useful conversation than a row of shiny counters.
-
-<div align="center">
 
 ---
 
-<sub><b>SERGEYDEV</b> &nbsp; / &nbsp; INDEPENDENTLY CURIOUS, PERPETUALLY UNDER CONSTRUCTION.</sub>
+<div align="center">
+
+### LESS NOISE. MORE UNDERSTANDING.
+
+<sub>SERGEYDEV / BUILT THROUGH CURIOSITY, DEBUGGING, AND ITERATION.</sub>
 
 </div>
