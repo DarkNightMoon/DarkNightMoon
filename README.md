@@ -1,89 +1,117 @@
-<!-- DARKNIGHTMOON | monochrome GitHub profile -->
+<!-- DARKNIGHTMOON // monochrome profile -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080808,50:202020,100:080808&text=DARKNIGHTMOON&fontColor=F2F2F2&fontSize=46&fontAlignY=48&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20REPEAT&descSize=12&descColor=A3A3A3&animation=fadeIn" width="100%" alt="DarkNightMoon — Build, Learn, Repeat" />
+```text
+          .          *              .       *
+                    .       .  .-.
+       *       .             (   )       .
+                            (     )
+          .          *       `-'-'              *
+   .                 _..._                 .
+                    .:::::::.
+                  .:::::::::::.
+                  :::::::::::::       *
+                  ':::::::::::'
+                    ':::::::'
+                       `'-'
+```
+
+```text
+██████╗  █████╗ ██████╗ ██╗  ██╗███╗   ██╗██╗ ██████╗ ██╗  ██╗████████╗███╗   ███╗ ██████╗  ██████╗ ███╗   ██╗
+██╔══██╗██╔══██╗██╔══██╗██║ ██╔╝████╗  ██║██║██╔════╝ ██║  ██║╚══██╔══╝████╗ ████║██╔═══██╗██╔═══██╗████╗  ██║
+██║  ██║███████║██████╔╝█████╔╝ ██╔██╗ ██║██║██║  ███╗███████║   ██║   ██╔████╔██║██║   ██║██║   ██║██╔██╗ ██║
+██║  ██║██╔══██║██╔══██╗██╔═██╗ ██║╚██╗██║██║██║   ██║██╔══██║   ██║   ██║╚██╔╝██║██║   ██║██║   ██║██║╚██╗██║
+██████╔╝██║  ██║██║  ██║██║  ██╗██║ ╚████║██║╚██████╔╝██║  ██║   ██║   ██║ ╚═╝ ██║╚██████╔╝╚██████╔╝██║ ╚████║
+╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝
+```
+
+### `BUILD / BREAK / UNDERSTAND / REPEAT`
+
+<sub>INDEPENDENT DEVELOPER · SOFTWARE EXPLORER · ALWAYS EXPERIMENTING</sub>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-DarkNightMoon-181818?style=flat-square&logo=github&logoColor=white)](https://github.com/DarkNightMoon)
-![Profile views](https://komarev.com/ghpvc/?username=DarkNightMoon&style=flat-square&color=333333&label=PROFILE+VIEWS)
+[![GitHub](https://img.shields.io/badge/GITHUB- DARKNIGHTMOON-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DarkNightMoon)
+![Profile views](https://komarev.com/ghpvc/?username=DarkNightMoon&style=for-the-badge&color=333333&label=VISITORS)
 
 </div>
 
 ---
 
-## `$ whoami`
+```bash
+┌─[ darknightmoon@github ]
+└──╼ $ ./introduce.sh
 
-I'm an independent developer who enjoys understanding how software works and building things from the ground up.
+  NAME       : DarkNightMoon
+  ROLE       : Independent developer
+  APPROACH   : Learn by building
+  INTERESTS  : Systems / Desktop / Automation
+  CURRENTLY  : Exploring Rust & software engineering
 
-I learn by experimenting, solving problems, and turning ideas into working projects. I'm especially interested in systems, desktop software, and automation.
-
-```sh
-┌──(guest㉿darknightmoon)-[~]
-└─$ cat profile.txt
-
-  mindset    : learn by building
-  interests  : software · systems · automation
-  exploring  : Rust and software engineering
-  philosophy : understand it, then build it
-└────────────────────────────────────────────
+  "Understand the machine. Then make it do something useful."
 ```
 
-## `$ interests`
+## `01  //  ABOUT`
+
+I like figuring out how things work beneath the surface: how programs are structured, how systems behave, and how separate pieces become useful software.
+
+Most of my learning happens through experimentation. I would rather build a small working tool, hit a wall, debug it, and understand the reason than just collect tutorials.
+
+## `02  //  AREAS OF INTEREST`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 / Systems & Low-level**
+### `[ SYSTEMS ]`
 
-Exploring how software interacts with operating systems, memory, and hardware.
+Operating systems, low-level concepts, performance, and the mechanics behind software.
 
 </td>
 <td width="50%" valign="top">
 
-**02 / Desktop Software**
+### `[ APPLICATIONS ]`
 
-Interested in building useful, responsive applications for the desktop.
+Desktop tools, interfaces, and practical software built to solve real problems.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03 / Automation**
+### `[ AUTOMATION ]`
 
-Finding ways to reduce repetitive work through practical tooling.
+Scripting, workflow automation, and tools that remove repetitive work.
 
 </td>
 <td width="50%" valign="top">
 
-**04 / Experimentation**
+### `[ EXPERIMENTS ]`
 
-Prototyping ideas, testing technologies, and learning through implementation.
+Prototypes, unfamiliar technologies, and learning through implementation.
 
 </td>
 </tr>
 </table>
 
-## `$ currently_learning`
+## `03  //  ON THE WORKBENCH`
 
 <div align="center">
 
-[![Rust](https://img.shields.io/badge/Rust-Exploring-242424?style=for-the-badge&logo=rust&logoColor=F5F5F5)](https://www.rust-lang.org/)
-[![Git](https://img.shields.io/badge/Git-Version_Control-242424?style=for-the-badge&logo=git&logoColor=F5F5F5)](https://git-scm.com/)
+[![Rust](https://img.shields.io/badge/RUST-EXPLORING-202020?style=for-the-badge&logo=rust&logoColor=E5E5E5)](https://www.rust-lang.org/)
+[![Git](https://img.shields.io/badge/GIT-VERSION_CONTROL-202020?style=for-the-badge&logo=git&logoColor=E5E5E5)](https://git-scm.com/)
 
 </div>
 
-> This section reflects what I'm actively exploring—not a claim of mastery.
+<sub>Technologies shown here reflect current learning, not claimed expertise.</sub>
 
-## `$ github_stats`
+## `04  //  GITHUB TELEMETRY`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DarkNightMoon&show_icons=true&hide_border=true&bg_color=090909&title_color=F2F2F2&text_color=A3A3A3&icon_color=D4D4D4&ring_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkNightMoon&layout=compact&hide_border=true&bg_color=090909&title_color=F2F2F2&text_color=A3A3A3" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkNightMoon&show_icons=true&hide_border=true&bg_color=090909&title_color=F2F2F2&text_color=A3A3A3&icon_color=D4D4D4&ring_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkNightMoon&layout=compact&hide_border=true&bg_color=090909&title_color=F2F2F2&text_color=A3A3A3" alt="Most used languages" />
 
 <br/>
 
@@ -96,14 +124,17 @@ Prototyping ideas, testing technologies, and learning through implementation.
 <div align="center">
 
 ```text
-$ exit
+   .       *             .                 *
+             ┌──────────────────────────────┐
+             │  SESSION CLOSED              │
+             │                              │
+             │  Thanks for stopping by.     │
+             │  Keep questioning everything.│
+             └──────────────────────────────┘
 
-Thanks for visiting.
-Keep building. Keep questioning.
-
-DARKNIGHTMOON // EOF
+             DARKNIGHTMOON  //  EOF
 ```
 
-<sub>MONOCHROME BY DESIGN · OPEN-ENDED BY NATURE</sub>
+<sub>DESIGNED IN BLACK & GREY · POWERED BY CURIOSITY</sub>
 
 </div>
