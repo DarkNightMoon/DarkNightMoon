@@ -1,155 +1,117 @@
-<!-- SERGEYDEV // HACKER WORKSTATION -->
+<!-- SERGEYDEV / PROFILE INDEX -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050505,25:171717,55:454545,78:242424,100:050505&text=SergeyDEV&fontColor=F5F5F5&fontSize=76&fontAlignY=42&desc=INDEPENDENT%20DEVELOPER%20%2F%2F%20ALWAYS%20BUILDING&descSize=13&descColor=C4C4C4&descAlignY=62&animation=fadeIn" width="100%" alt="SergeyDEV workstation banner" />
-
-```text
-┌───────────────────────────────────────────────────────────────┐
-│  SERGEY@DEVSTATION                                  [_][□][X] │
-├───────────────────────────────────────────────────────────────┤
-│                                                               │
-│  █████ █████ ████  █████ █████ █   █ ████  █████ █   █        │
-│  █     █     █   █ █     █     █   █ █   █ █     █   █        │
-│  █     █     █   █ █     █      █ █  █   █ █     █   █        │
-│  █████ ████  ████  █ ███ ████    █   █   █ ████   █ █         │
-│      █ █     █  █  █   █ █       █   █   █ █      █ █         │
-│  █████ █████ █   █ █████ █████   █   ████  █████   █          │
-│                                                               │
-│  [ SYSTEM ONLINE ]                         [ SESSION: ACTIVE ]│
-└───────────────────────────────────────────────────────────────┘
-```
-
-### `> BUILD  /  DEBUG  /  UNDERSTAND  /  REPEAT`
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-SergeyDEV-202020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DarkNightMoon)
-![Profile views](https://komarev.com/ghpvc/?username=DarkNightMoon&style=for-the-badge&color=444444&label=VISITORS)
-
+  <img src="https://raw.githubusercontent.com/DarkNightMoon/DarkNightMoon/main/assets/sergeydev-cover.svg" width="100%" alt="SergeyDEV — Learn deeply. Build deliberately." />
+  <br/>
+  <h3>Curiosity, engineered.</h3>
+  <p><code>SOFTWARE · SYSTEMS · AUTOMATION · EXPERIMENTS</code></p>
+  <p>
+    <a href="https://github.com/DarkNightMoon">GITHUB</a>
+    &nbsp; / &nbsp;
+    <a href="https://github.com/DarkNightMoon?tab=repositories">PROJECT ARCHIVE</a>
+  </p>
 </div>
 
 ---
 
-## `01 // CONNECTION ESTABLISHED`
-
-```console
-┌──[ sergey@devstation ]─[ ~ ]
-└─$ whoami
-
-  Sergey
-  Independent developer
-  Curious by default. Practical by design.
-
-┌──[ sergey@devstation ]─[ ~/profile ]
-└─$ cat mission.txt
-
-  Learn how things work.
-  Build useful software.
-  Break things. Debug them.
-  Repeat until it makes sense.
-```
-
-## `02 // ABOUT THE OPERATOR`
-
-I'm interested in how software works beneath the surface: how programs are structured, how systems behave, and how separate components become useful applications.
-
-I learn by experimenting, building, debugging, and understanding why something works—not just copying the result.
-
-## `03 // ACTIVE TERMINALS`
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-**`[01] SYSTEMS`**
+###  ABOUT
 
-```text
-> inspect architecture
-> understand processes
-> explore low-level concepts
-```
+I'm a developer in the making, drawn to the parts of computing that sit just below the surface: how systems fit together, how software behaves, and how an idea becomes something you can actually use.
 
-</td>
-<td width="50%" valign="top">
+I learn by building. That means prototypes, broken builds, debugging sessions, reading source, and occasionally discovering that the clever solution was the wrong one.
 
-**`[02] APPLICATIONS`**
-
-```text
-> design useful tools
-> build desktop software
-> solve practical problems
-```
+**I value understanding over collecting tools.**
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="42%" valign="top">
 
-**`[03] AUTOMATION`**
+###  CURRENT FIXATIONS
 
-```text
-> script repetitive tasks
-> connect workflows
-> build small utilities
-```
+- Systems programming & Rust
+- Desktop software
+- Automation and agentic tools
+- Local AI and model integration
+- Android development
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-**`[04] EXPERIMENTS`**
+**Working principle**
 
-```text
-> prototype ideas
-> test unfamiliar tech
-> learn through implementation
-```
+<code>Make it work → understand it → make it better.</code>
 
 </td>
 </tr>
 </table>
 
-## `04 // CURRENT TOOLCHAIN`
+## SELECTED WORK / THE WORKBENCH
+
+These are the kinds of systems I'm exploring and building—not a list of polished products pretending to be shipped.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 01 — SENTINEL
+**Desktop automation**
+
+A Windows-side assistant concept focused on controlling desktop workflows, browser automation, and turning repetitive actions into reliable procedures.
+
+<sub>FOCUS&nbsp; / &nbsp;WINDOWS · RUST/PYTHON EXPLORATION · BROWSER AUTOMATION</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 02 — OSMIUM
+**Personal Android assistant**
+
+An Android-first assistant concept exploring voice interaction, device workflows, activity context, and a bridge to locally hosted AI.
+
+<sub>FOCUS&nbsp; / &nbsp;ANDROID · KOTLIN · LOCAL AI INTEGRATION</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 03 — SMALL TOOLS
+**Utilities & experiments**
+
+Small applications and scripts built to solve a concrete problem, test an idea, or understand a technology from the inside.
+
+</td>
+<td width="50%" valign="top">
+
+#### 04 — THE LEARNING CURVE
+**Rust & systems**
+
+Currently spending time with Rust: ownership, borrowing, error handling, project structure, and the trade-offs behind systems-level software.
+
+</td>
+</tr>
+</table>
+
+## TOOLBOX / IN PROGRESS
 
 <div align="center">
-
-[![Rust](https://img.shields.io/badge/RUST-EXPLORING-242424?style=for-the-badge&logo=rust&logoColor=F5F5F5)](https://www.rust-lang.org/)
-[![Git](https://img.shields.io/badge/GIT-VERSION_CONTROL-242424?style=for-the-badge&logo=git&logoColor=F5F5F5)](https://git-scm.com/)
-
+  <img src="https://skillicons.dev/icons?i=rust,python,kotlin,git,github,windows,linux&theme=dark" alt="Rust, Python, Kotlin, Git, GitHub, Windows and Linux" />
+  <br/>
+  <sub>Learning and using these technologies at different depths. No proficiency inflation.</sub>
 </div>
 
-<sub>Displayed technologies reflect current learning, not claimed mastery.</sub>
+## A NOTE ON THIS PROFILE
 
-## `05 // REPOSITORY MONITOR`
+I'm not here to make a wall of badges look like experience. This page is a snapshot of what I'm exploring, what I'm building, and what I want to understand next.
+
+If a repository catches your eye, open it, inspect the code, and tell me what could be better. That's a more useful conversation than a row of shiny counters.
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DarkNightMoon&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5F5F5&text_color=B8B8B8&icon_color=E0E0E0&ring_color=FFFFFF&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkNightMoon&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5F5F5&text_color=B8B8B8" alt="Most used languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarkNightMoon&bg_color=0D0D0D&color=B8B8B8&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-
-</div>
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:050505,45:333333,75:666666,100:111111" width="100%" alt="Dark silver gradient footer" />
-
-```text
-┌───────────────────────────────────────────────────────┐
-│  CONNECTION CLOSED                                    │
-│                                                       │
-│  Thanks for visiting the workstation.                │
-│  Stay curious. Keep building.                         │
-│                                                       │
-│  SERGEYDEV // END OF LINE                             │
-└───────────────────────────────────────────────────────┘
-```
-
-<sub>MONOCHROME WORKSTATION · SILVER GRADIENT · NO SHORTCUTS</sub>
+<sub><b>SERGEYDEV</b> &nbsp; / &nbsp; INDEPENDENTLY CURIOUS, PERPETUALLY UNDER CONSTRUCTION.</sub>
 
 </div>
